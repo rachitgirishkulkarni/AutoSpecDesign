@@ -1,0 +1,24 @@
+# Bytecode + caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.txt
+
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+temp_files/
